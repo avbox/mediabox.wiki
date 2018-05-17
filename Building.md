@@ -16,7 +16,7 @@ that developement versions of the following packages are installed:
 - pangocairo
 - alsa-lib
 - All dependencies for the selected video driver (ie. libX11 and mesa for X11,
-   libdrm and mesa for DRM, and the Raspberry Pi userland package for VC4.
+   libdrm and mesa for DRM, and the Raspberry Pi userland package for VC4).
 - ffmpeg libraries
 - libcurl
 - libupnp
