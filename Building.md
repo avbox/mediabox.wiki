@@ -30,10 +30,11 @@ that developement versions of the following packages are installed:
 Then simply run:
 
 ```
-# ./autogen.sh
-# ./configure --enable-debug --enable-ionice --enable-realtime --enable-dvd --enable-bluetooth --enable-x11 --enable-libdrm
-# make
-# make install
+$ git clone https://github.com/avbox/mediabox
+$ ./autogen.sh
+$ ./configure --enable-debug --enable-ionice --enable-realtime --enable-dvd --enable-bluetooth --enable-x11 --enable-libdrm
+$ make
+$ make install
 ```
 
 Generate Bootable Image
