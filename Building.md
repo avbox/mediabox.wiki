@@ -1,6 +1,3 @@
-Building MediaBox
-=================
-
 Requirements
 ------------
 - Modern Linux distribution with the essential build tools (gcc, autotools, git, etc).
