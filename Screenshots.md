@@ -5,4 +5,4 @@ The Home Screen is not very impressive. It simply displays the current date and 
 
 Web-Based Remote Control
 ------------------------
-Comming soon.
+[[/images/webremote.png|Web-Based Remote]]
